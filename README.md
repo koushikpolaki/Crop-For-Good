@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌿 Croply AI
+# 🌿 Crop-For-Good
 
 ### AI-Powered Plant Health Platform
 
@@ -223,8 +223,8 @@ flowchart LR
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/rohithuppala-code/Croply_AI.git
-cd Croply_AI
+git clone https://github.com/koushikpolaki/Crop-For-Good.git
+cd Crop-For-Good
 ```
 
 ### 2. Backend Setup & Run
@@ -320,7 +320,7 @@ Health check endpoint.
 **Response:**
 ```json
 {
-  "app": "Croply AI",
+  "app": "Crop-For-Good",
   "version": "1.0.0",
   "endpoints": ["/predict", "/chat", "/care-tips"]
 }
@@ -442,7 +442,7 @@ ResNet50 (ImageNet pre-trained, frozen early layers)
 ## 📁 Project Structure
 
 ```
-Croply_AI/
+Crop-For-Good/
 ├── backend/
 │       │   ├── main.py                      # FastAPI REST endpoints (incl. image validation)
 │       │   ├── predict.py                   # Image preprocessing + inference
